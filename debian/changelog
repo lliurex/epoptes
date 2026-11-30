@@ -1,4 +1,10 @@
-epoptes (1:23.08-2) noble; urgency=medium
+epoptes (1:23.08-1+lliurex6) noble; urgency=medium
+
+  * First noble upload
+
+ -- Hector Garcia Huerta <hectorgh@gmail.com>  Mon, 30 Nov 2026 11:12:44 +0100
+
+epoptes (1:23.08-1+lliurex5) noble; urgency=medium
 
   * Adding Wayland Patches 
 
