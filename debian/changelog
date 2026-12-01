@@ -1,3 +1,9 @@
+epoptes (1:23.08-1+lliurex8) noble; urgency=medium
+
+  * added tigervnc-tools dependency 
+
+ -- Hector Garcia Huerta <hectorgh@gmail.com>  Tue, 01 Dec 2026 12:51:07 +0100
+
 epoptes (1:23.08-1+lliurex6) noble; urgency=medium
 
   * First noble upload
