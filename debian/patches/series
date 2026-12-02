@@ -16,3 +16,4 @@
 0016-Disable-wayland-test.patch
 0017-Disable-wayland-test-gui.patch
 0018-endsession-KDE.patch
+0019-Force_mute_unmute_in_clients.patch
