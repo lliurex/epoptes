@@ -402,11 +402,11 @@ index 091222f..f001c2a 100644
 +
 +        if (yo == cliente):
 +            return 1
-+            import subprocess as sp
-+            p1 = sp.Popen(["id",yo],stdout=sp.PIPE)
-+            p2 = sp.Popen(["id",cliente],stdout=sp.PIPE)
-+            out1,err1 = p1.communicate()
-+            out2,err2 = p2.communicate()
++        
++        p1 = subprocess.Popen(["id",yo],stdout=subprocess.PIPE)
++        p2 = subprocess.Popen(["id",cliente],stdout=subprocess.PIPE)
++        out1,err1 = p1.communicate()
++        out2,err2 = p2.communicate()
 +
 +        if type(out1) is bytes:
 +            out1=out1.decode()
